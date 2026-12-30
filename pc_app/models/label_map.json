@@ -1,0 +1,10 @@
+{
+  "labels": [
+    "N",
+    "S",
+    "V",
+    "F",
+    "Q"
+  ],
+  "target_beat_samples": 256
+}
